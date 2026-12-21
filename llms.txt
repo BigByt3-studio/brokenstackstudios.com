@@ -10,10 +10,21 @@ Client work is under NDA, so the site describes capabilities rather than naming 
 - [About](https://brokenstackstudios.com/about/): BrokenStack Studios LLC is a Florida-based, AI-native studio for AI consulting, autonomy, cybersecurity, and enterprise platforms.
 - [Apps](https://brokenstackstudios.com/apps/): Mobile apps built and published by BrokenStack Studios, including Paystride, a paycheck-based budget app on Google Play.
 - [Contact](https://brokenstackstudios.com/contact/): Contact BrokenStack Studios about AI, agents, security, or app support: support@brokenstackstudios.com.
+- [Paystride](https://brokenstackstudios.com/paystride/): Paystride is a paycheck budget app: each bill lands on the paycheck that pays it, so you always know what’s safe to spend until payday. Free on Google Play.
+- [Paycheck budgeting guides](https://brokenstackstudios.com/paystride/guides/): Free guides to budgeting by paycheck: which bills to pay with which check, bills due before payday, three-paycheck months, debt snowball vs avalanche, and how big a buffer to keep.
 - [Privacy Policy](https://brokenstackstudios.com/privacy/): How BrokenStack Studios handles information on brokenstackstudios.com.
 - [Services](https://brokenstackstudios.com/services/): AI consulting, AI agents and MCP integrations, cloud security and automated response, and the custom platforms, apps and AWS infrastructure that deliver them.
 - [Terms of Use](https://brokenstackstudios.com/terms/): Terms of use for brokenstackstudios.com.
 - [Work](https://brokenstackstudios.com/work/): Production platforms, AI agents, security automation, data pipelines and cloud infrastructure built by BrokenStack Studios.
+
+## Paystride guides (paycheck budgeting)
+
+- [What to do when bills are due before payday](https://brokenstackstudios.com/paystride/guides/bills-due-before-payday/): Options when a bill is due before your next paycheck: set money aside from the check before, move the due date, split the payment, and what costs to avoid.
+- [Biweekly vs. semi-monthly pay, and three-paycheck months](https://brokenstackstudios.com/paystride/guides/biweekly-vs-semimonthly-paychecks/): Biweekly pay is 26 checks a year, not 24. How to turn a paycheck into a monthly figure correctly, and how to budget for months with a third paycheck.
+- [Debt snowball vs. avalanche on a paycheck budget](https://brokenstackstudios.com/paystride/guides/debt-snowball-vs-avalanche/): How the debt snowball and avalanche work, worked examples showing when the difference is small and when it’s large, and the minimum-payment trap.
+- [How much buffer to keep in a paycheck budget](https://brokenstackstudios.com/paystride/guides/how-much-buffer-to-keep/): The difference between a payday buffer and an emergency fund, how to size each with simple math, and how to build them one paycheck at a time.
+- [How to budget by paycheck](https://brokenstackstudios.com/paystride/guides/how-to-budget-by-paycheck/): A step-by-step paycheck budget: list paydays and bills, give each bill to the paycheck that pays it, and balance lopsided checks. Worked example included.
+- [Which bills to pay with which paycheck](https://brokenstackstudios.com/paystride/guides/which-paycheck-pays-which-bill/): The simple rule for splitting bills between paychecks, how to leave time for payments to go through, and what changes when you’re paid every two weeks.
 
 ## Contact
 
