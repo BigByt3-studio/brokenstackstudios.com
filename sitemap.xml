@@ -5,41 +5,6 @@
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
     </url>
-                            <url>
-            <loc>https://brokenstackstudios.com/services/</loc>
-            <lastmod>2026-12-20T22:48:51-05:00</lastmod>            <changefreq>monthly</changefreq>
-            <priority>0.7</priority>
-        </url>
-                    <url>
-            <loc>https://brokenstackstudios.com/apps/</loc>
-            <lastmod>2026-12-20T22:48:51-05:00</lastmod>            <changefreq>monthly</changefreq>
-            <priority>0.7</priority>
-        </url>
-                    <url>
-            <loc>https://brokenstackstudios.com/work/</loc>
-            <lastmod>2026-12-20T22:48:51-05:00</lastmod>            <changefreq>monthly</changefreq>
-            <priority>0.7</priority>
-        </url>
-                    <url>
-            <loc>https://brokenstackstudios.com/about/</loc>
-            <lastmod>2026-12-20T22:48:51-05:00</lastmod>            <changefreq>monthly</changefreq>
-            <priority>0.7</priority>
-        </url>
-                    <url>
-            <loc>https://brokenstackstudios.com/contact/</loc>
-            <lastmod>2026-12-20T22:48:51-05:00</lastmod>            <changefreq>monthly</changefreq>
-            <priority>0.7</priority>
-        </url>
-                    <url>
-            <loc>https://brokenstackstudios.com/privacy/</loc>
-            <lastmod>2026-12-20T22:48:51-05:00</lastmod>            <changefreq>monthly</changefreq>
-            <priority>0.7</priority>
-        </url>
-                    <url>
-            <loc>https://brokenstackstudios.com/terms/</loc>
-            <lastmod>2026-12-20T22:48:51-05:00</lastmod>            <changefreq>monthly</changefreq>
-            <priority>0.7</priority>
-        </url>
                     <url>
             <loc>https://brokenstackstudios.com/paystride/</loc>
             <lastmod>2026-12-20T09:00:00-05:00</lastmod>            <changefreq>monthly</changefreq>
@@ -77,6 +42,46 @@
         </url>
                     <url>
             <loc>https://brokenstackstudios.com/paystride/guides/how-much-buffer-to-keep/</loc>
+            <lastmod>2026-12-20T09:00:00-05:00</lastmod>            <changefreq>monthly</changefreq>
+            <priority>0.7</priority>
+        </url>
+                            <url>
+            <loc>https://brokenstackstudios.com/services/</loc>
+            <lastmod>2026-12-22T21:58:13-05:00</lastmod>            <changefreq>monthly</changefreq>
+            <priority>0.7</priority>
+        </url>
+                    <url>
+            <loc>https://brokenstackstudios.com/apps/</loc>
+            <lastmod>2026-12-22T21:58:13-05:00</lastmod>            <changefreq>monthly</changefreq>
+            <priority>0.7</priority>
+        </url>
+                    <url>
+            <loc>https://brokenstackstudios.com/work/</loc>
+            <lastmod>2026-12-22T21:58:13-05:00</lastmod>            <changefreq>monthly</changefreq>
+            <priority>0.7</priority>
+        </url>
+                    <url>
+            <loc>https://brokenstackstudios.com/about/</loc>
+            <lastmod>2026-12-22T21:58:13-05:00</lastmod>            <changefreq>monthly</changefreq>
+            <priority>0.7</priority>
+        </url>
+                    <url>
+            <loc>https://brokenstackstudios.com/contact/</loc>
+            <lastmod>2026-12-22T21:58:13-05:00</lastmod>            <changefreq>monthly</changefreq>
+            <priority>0.7</priority>
+        </url>
+                    <url>
+            <loc>https://brokenstackstudios.com/privacy/</loc>
+            <lastmod>2026-12-22T21:58:13-05:00</lastmod>            <changefreq>monthly</changefreq>
+            <priority>0.7</priority>
+        </url>
+                    <url>
+            <loc>https://brokenstackstudios.com/terms/</loc>
+            <lastmod>2026-12-22T21:58:13-05:00</lastmod>            <changefreq>monthly</changefreq>
+            <priority>0.7</priority>
+        </url>
+                    <url>
+            <loc>https://brokenstackstudios.com/paystride/paycheck-budget-template/</loc>
             <lastmod>2026-12-20T09:00:00-05:00</lastmod>            <changefreq>monthly</changefreq>
             <priority>0.7</priority>
         </url>

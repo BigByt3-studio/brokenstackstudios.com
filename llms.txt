@@ -1,17 +1,18 @@
 # BrokenStack Studios
 
-> BrokenStack Studios LLC is a Florida-based, AI-native studio. It offers AI consulting and strategy, AI agents and autonomy (including MCP servers and AI built into business applications), and cybersecurity, supported by custom platforms (CRM, CMS, ERP), mobile apps, ETL and AWS infrastructure.
+> BrokenStack Studios LLC is an AI-native studio based in North Port, Florida (Sarasota County), working with businesses in Southwest Florida and across the U.S. It offers AI consulting and strategy, AI agents and autonomy (including MCP servers and AI built into business applications), and cybersecurity, supported by custom platforms (CRM, CMS, ERP), mobile apps, ETL and AWS infrastructure.
 
 Client work is under NDA, so the site describes capabilities rather than naming clients. BrokenStack also publishes its own apps, starting with Paystride, a paycheck-based budget app on Google Play.
 
 ## Pages
 
-- [BrokenStack Studios](https://brokenstackstudios.com/): BrokenStack Studios is an AI-native studio: AI consulting, AI agents and autonomy, cybersecurity, and the enterprise platforms and apps that put it to work.
-- [About](https://brokenstackstudios.com/about/): BrokenStack Studios LLC is a Florida-based, AI-native studio for AI consulting, autonomy, cybersecurity, and enterprise platforms.
+- [BrokenStack Studios](https://brokenstackstudios.com/): BrokenStack Studios is an AI-native studio in North Port, Florida: AI consulting, AI agents and autonomy, cybersecurity, and the platforms and apps that put it to work, for businesses nationwide.
+- [About](https://brokenstackstudios.com/about/): BrokenStack Studios LLC is an AI-native studio in North Port, Florida (Sarasota County) for AI consulting, autonomy, cybersecurity, and enterprise platforms, working with businesses nationwide.
 - [Apps](https://brokenstackstudios.com/apps/): Mobile apps built and published by BrokenStack Studios, including Paystride, a paycheck-based budget app on Google Play.
 - [Contact](https://brokenstackstudios.com/contact/): Contact BrokenStack Studios about AI, agents, security, or app support: support@brokenstackstudios.com.
 - [Paystride](https://brokenstackstudios.com/paystride/): Paystride is a paycheck budget app: each bill lands on the paycheck that pays it, so you always know what’s safe to spend until payday. Free on Google Play.
 - [Paycheck budgeting guides](https://brokenstackstudios.com/paystride/guides/): Free guides to budgeting by paycheck: which bills to pay with which check, bills due before payday, three-paycheck months, debt snowball vs avalanche, and how big a buffer to keep.
+- [Free paycheck budget template](https://brokenstackstudios.com/paystride/paycheck-budget-template/): Download a free Excel template for four biweekly paychecks. Match bills to paydays and see what remains after everyday spending.
 - [Privacy Policy](https://brokenstackstudios.com/privacy/): How BrokenStack Studios handles information on brokenstackstudios.com.
 - [Services](https://brokenstackstudios.com/services/): AI consulting, AI agents and MCP integrations, cloud security and automated response, and the custom platforms, apps and AWS infrastructure that deliver them.
 - [Terms of Use](https://brokenstackstudios.com/terms/): Terms of use for brokenstackstudios.com.
